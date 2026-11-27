@@ -1,4 +1,4 @@
-"""Plataforma de simulación de Montecarlo para planeamiento minero."""
+"""Simulación de Montecarlo - Minería - Janeth Ramos"""
 import hashlib
 import json
 
