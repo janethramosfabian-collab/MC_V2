@@ -26,7 +26,7 @@ def firma_de(entradas, supuestos) -> str:
     return hashlib.md5(json.dumps(payload, sort_keys=True).encode()).hexdigest()
 
 
-st.title("⛏️ Montecarlo para planeamiento minero")
+st.title("⛏️ Montecarlo en Minería - Janeth Ramos")
 st.caption("Compara escenarios de producción con incertidumbre en el precio y en la certeza geológica, y decide cuál tiene más probabilidad de cumplir el plan.")
 
 t1, t2, t3, t4, t5, t6 = st.tabs(["1 · Escenarios", "2 · Incertidumbre", "3 · Resultados", "4 · Comparación",
